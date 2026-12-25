@@ -1,0 +1,51 @@
+{
+  "sha": "a03653a0fd282ea1df98ec70758ea4c36e480fbd",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "tone",
+  "entry": "tone-pick",
+  "files": [
+    {
+      "name": "tone-pick.mp4",
+      "sha256": "d52a1a9cfc3719a8d8ace1d198e22b197fdafd938951f6891230b94903ee2885",
+      "bytes": 42706,
+      "kind": "video"
+    },
+    {
+      "name": "tone-pick.gif",
+      "sha256": "033e29c14f0caa00e83571e764c8bbc779c46b50069ee13310b37f1e855216af",
+      "bytes": 69259,
+      "kind": "gif"
+    },
+    {
+      "name": "tone-pick-end.png",
+      "sha256": "23aae94130e883b2e67bdc0a57e7f06a81d05a98d6e24791f718961c9f5479fe",
+      "bytes": 157349,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-25T09:48:17.176069+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 3,
+    "items": [
+      {
+        "name": "tone-pick.gif",
+        "sha256": "033e29c14f0caa00e83571e764c8bbc779c46b50069ee13310b37f1e855216af"
+      },
+      {
+        "name": "tone-pick-end.png",
+        "sha256": "23aae94130e883b2e67bdc0a57e7f06a81d05a98d6e24791f718961c9f5479fe"
+      }
+    ],
+    "videos": {
+      "tone-pick.mp4": {
+        "sha256": "d52a1a9cfc3719a8d8ace1d198e22b197fdafd938951f6891230b94903ee2885",
+        "frames": 1
+      }
+    },
+    "reviewed_at": "2026-12-25T09:51:49.989114+08:00"
+  }
+}
