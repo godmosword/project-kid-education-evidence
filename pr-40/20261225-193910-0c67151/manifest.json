@@ -1,0 +1,51 @@
+{
+  "sha": "0c67151f154ab9f5785def16496ef04afbb8ef87",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "map",
+  "entry": "tap-level",
+  "files": [
+    {
+      "name": "map-to-unit1.mp4",
+      "sha256": "b7357104f0b445ef7832af6578000c6a6ba886387d07dede893bdc6c5479e9ee",
+      "bytes": 86682,
+      "kind": "video"
+    },
+    {
+      "name": "map-to-unit1.gif",
+      "sha256": "d96a57f85a598ec82c3ec2a0ed56ef1d2e2f03ef834af790785a3fc0cf153334",
+      "bytes": 135140,
+      "kind": "gif"
+    },
+    {
+      "name": "map-to-unit1-end.png",
+      "sha256": "a83bd55d50557934dd7fc9fc6d6478ff54fc43cde9b58f27e330095aa3c86e1d",
+      "bytes": 121901,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-25T19:39:10.708199+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 4,
+    "items": [
+      {
+        "name": "map-to-unit1.gif",
+        "sha256": "d96a57f85a598ec82c3ec2a0ed56ef1d2e2f03ef834af790785a3fc0cf153334"
+      },
+      {
+        "name": "map-to-unit1-end.png",
+        "sha256": "a83bd55d50557934dd7fc9fc6d6478ff54fc43cde9b58f27e330095aa3c86e1d"
+      }
+    ],
+    "videos": {
+      "map-to-unit1.mp4": {
+        "sha256": "b7357104f0b445ef7832af6578000c6a6ba886387d07dede893bdc6c5479e9ee",
+        "frames": 2
+      }
+    },
+    "reviewed_at": "2026-12-25T19:42:05.202292+08:00"
+  }
+}
