@@ -1,0 +1,51 @@
+{
+  "sha": "a03653a0fd282ea1df98ec70758ea4c36e480fbd",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "map",
+  "entry": "app-launch",
+  "files": [
+    {
+      "name": "map-islands.png",
+      "sha256": "9604ca4c223cc6301206ef3d0aa82e52fd15f48d5f168c1a6e65f0c0838d1242",
+      "bytes": 150371,
+      "kind": "screenshot"
+    },
+    {
+      "name": "map-launch.mp4",
+      "sha256": "dd578e70f3253839c032ab4bf180425d668976cf10f2ecfc701125252bc896e0",
+      "bytes": 654580,
+      "kind": "video"
+    },
+    {
+      "name": "map-launch.gif",
+      "sha256": "f3f05cc474d9bb4188da164faccbb466e3f0f0c96902085dec3e155c7cc207e2",
+      "bytes": 247855,
+      "kind": "gif"
+    }
+  ],
+  "captured_at": "2026-12-25T09:46:58.213403+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 3,
+    "items": [
+      {
+        "name": "map-islands.png",
+        "sha256": "9604ca4c223cc6301206ef3d0aa82e52fd15f48d5f168c1a6e65f0c0838d1242"
+      },
+      {
+        "name": "map-launch.gif",
+        "sha256": "f3f05cc474d9bb4188da164faccbb466e3f0f0c96902085dec3e155c7cc207e2"
+      }
+    ],
+    "videos": {
+      "map-launch.mp4": {
+        "sha256": "dd578e70f3253839c032ab4bf180425d668976cf10f2ecfc701125252bc896e0",
+        "frames": 1
+      }
+    },
+    "reviewed_at": "2026-12-25T09:51:49.519100+08:00"
+  }
+}
