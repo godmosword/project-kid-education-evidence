@@ -1,0 +1,51 @@
+{
+  "sha": "a03653a0fd282ea1df98ec70758ea4c36e480fbd",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "spell-drag",
+  "entry": "drag-order",
+  "files": [
+    {
+      "name": "drag-order.mp4",
+      "sha256": "6d768650f0dc84d11ce85cd2ed70632e9fbb289473d0b38eead6d94ba91e873d",
+      "bytes": 56322,
+      "kind": "video"
+    },
+    {
+      "name": "drag-order.gif",
+      "sha256": "1ff6bc03d6a738b3453bfaa324a9c819bd011da0ddd03ec4d53ef1e745b786bc",
+      "bytes": 136052,
+      "kind": "gif"
+    },
+    {
+      "name": "drag-order-end.png",
+      "sha256": "2a544f88647fb4607996a295dbb98876e6e4a91a1983c9d37e09785811fa32ab",
+      "bytes": 154623,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-25T09:48:31.360625+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 4,
+    "items": [
+      {
+        "name": "drag-order.gif",
+        "sha256": "1ff6bc03d6a738b3453bfaa324a9c819bd011da0ddd03ec4d53ef1e745b786bc"
+      },
+      {
+        "name": "drag-order-end.png",
+        "sha256": "2a544f88647fb4607996a295dbb98876e6e4a91a1983c9d37e09785811fa32ab"
+      }
+    ],
+    "videos": {
+      "drag-order.mp4": {
+        "sha256": "6d768650f0dc84d11ce85cd2ed70632e9fbb289473d0b38eead6d94ba91e873d",
+        "frames": 2
+      }
+    },
+    "reviewed_at": "2026-12-25T09:51:50.075496+08:00"
+  }
+}
