@@ -1,0 +1,51 @@
+{
+  "sha": "a03653a0fd282ea1df98ec70758ea4c36e480fbd",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "listen-pick",
+  "entry": "listen-pick",
+  "files": [
+    {
+      "name": "listen-pick.mp4",
+      "sha256": "8711889496d299c6e81bc3e3d50395035426e3e6f7f9e345b47fc7e3d58ff8a3",
+      "bytes": 37952,
+      "kind": "video"
+    },
+    {
+      "name": "listen-pick.gif",
+      "sha256": "d2b4be52b328c3bfe67982758577db67cf8bffc64e41a114801ef8e78caeb6b8",
+      "bytes": 68797,
+      "kind": "gif"
+    },
+    {
+      "name": "listen-pick-end.png",
+      "sha256": "e7a7f04375ecf55beab725834642cdfda78c27a11035ed4499647b20d383ec09",
+      "bytes": 145847,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-25T09:48:02.399844+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 3,
+    "items": [
+      {
+        "name": "listen-pick.gif",
+        "sha256": "d2b4be52b328c3bfe67982758577db67cf8bffc64e41a114801ef8e78caeb6b8"
+      },
+      {
+        "name": "listen-pick-end.png",
+        "sha256": "e7a7f04375ecf55beab725834642cdfda78c27a11035ed4499647b20d383ec09"
+      }
+    ],
+    "videos": {
+      "listen-pick.mp4": {
+        "sha256": "8711889496d299c6e81bc3e3d50395035426e3e6f7f9e345b47fc7e3d58ff8a3",
+        "frames": 1
+      }
+    },
+    "reviewed_at": "2026-12-25T09:51:49.882746+08:00"
+  }
+}
