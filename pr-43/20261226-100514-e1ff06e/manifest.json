@@ -1,0 +1,51 @@
+{
+  "sha": "e1ff06ec2d64019aabc2c69f2023cc98f0ae2719",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "progress",
+  "entry": "celebrate-hold-exit",
+  "files": [
+    {
+      "name": "celebrate-hold-exit.mp4",
+      "sha256": "3e7eb00faf59a3cfe18d26ac6e9b62f16c214e37b6424d5565df37a6c833d469",
+      "bytes": 84955,
+      "kind": "video"
+    },
+    {
+      "name": "celebrate-hold-exit.gif",
+      "sha256": "751b7f0d1e043e93ac4f7258bcfe17170acddb17c9725f51e4a492863d66341c",
+      "bytes": 124454,
+      "kind": "gif"
+    },
+    {
+      "name": "celebrate-hold-exit-end.png",
+      "sha256": "1f59bf8627fd1ff42c48d799b1b4e8cdb711c66933190706e0bdc515beb2df90",
+      "bytes": 212069,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-26T10:05:14.811773+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 4,
+    "items": [
+      {
+        "name": "celebrate-hold-exit.gif",
+        "sha256": "751b7f0d1e043e93ac4f7258bcfe17170acddb17c9725f51e4a492863d66341c"
+      },
+      {
+        "name": "celebrate-hold-exit-end.png",
+        "sha256": "1f59bf8627fd1ff42c48d799b1b4e8cdb711c66933190706e0bdc515beb2df90"
+      }
+    ],
+    "videos": {
+      "celebrate-hold-exit.mp4": {
+        "sha256": "3e7eb00faf59a3cfe18d26ac6e9b62f16c214e37b6424d5565df37a6c833d469",
+        "frames": 2
+      }
+    },
+    "reviewed_at": "2026-12-26T10:06:49.426099+08:00"
+  }
+}
