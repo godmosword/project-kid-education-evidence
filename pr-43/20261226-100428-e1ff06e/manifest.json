@@ -1,0 +1,51 @@
+{
+  "sha": "e1ff06ec2d64019aabc2c69f2023cc98f0ae2719",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "progress",
+  "entry": "progress-persist",
+  "files": [
+    {
+      "name": "progress-persist.mp4",
+      "sha256": "1373d62d2fba0b6058526bc8cf58f307bd3222853be1a6081f09fa53ba308740",
+      "bytes": 134212,
+      "kind": "video"
+    },
+    {
+      "name": "progress-persist.gif",
+      "sha256": "0c235b37f3ff72e51e335e436844c01cdab6255b4f470e7759f59ae06706c912",
+      "bytes": 199221,
+      "kind": "gif"
+    },
+    {
+      "name": "progress-persist-end.png",
+      "sha256": "1f59bf8627fd1ff42c48d799b1b4e8cdb711c66933190706e0bdc515beb2df90",
+      "bytes": 212069,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-26T10:04:28.981566+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 5,
+    "items": [
+      {
+        "name": "progress-persist.gif",
+        "sha256": "0c235b37f3ff72e51e335e436844c01cdab6255b4f470e7759f59ae06706c912"
+      },
+      {
+        "name": "progress-persist-end.png",
+        "sha256": "1f59bf8627fd1ff42c48d799b1b4e8cdb711c66933190706e0bdc515beb2df90"
+      }
+    ],
+    "videos": {
+      "progress-persist.mp4": {
+        "sha256": "1373d62d2fba0b6058526bc8cf58f307bd3222853be1a6081f09fa53ba308740",
+        "frames": 3
+      }
+    },
+    "reviewed_at": "2026-12-26T10:06:49.048910+08:00"
+  }
+}
