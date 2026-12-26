@@ -1,0 +1,51 @@
+{
+  "sha": "0af34da296674a85d6174492522c73b8a92d7a23",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "progress",
+  "entry": "complete-hold-exit",
+  "files": [
+    {
+      "name": "find-car-complete-hold-exit.mp4",
+      "sha256": "0bfad74109445969a3e782b4296116569bef85cc8d3ff792cbd9555c1dd77c70",
+      "bytes": 166745,
+      "kind": "video"
+    },
+    {
+      "name": "find-car-complete-hold-exit.gif",
+      "sha256": "90ba2d3b009720331d92e8d3fb9ab495fde13e267d5a2955376620cd99fccac5",
+      "bytes": 405819,
+      "kind": "gif"
+    },
+    {
+      "name": "find-car-complete-hold-exit-end.png",
+      "sha256": "547f64712377a915e7d8bd267789eb816d00ec57535e689d8f62e8414c6056fa",
+      "bytes": 152347,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-26T18:59:23.622746+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 6,
+    "items": [
+      {
+        "name": "find-car-complete-hold-exit.gif",
+        "sha256": "90ba2d3b009720331d92e8d3fb9ab495fde13e267d5a2955376620cd99fccac5"
+      },
+      {
+        "name": "find-car-complete-hold-exit-end.png",
+        "sha256": "547f64712377a915e7d8bd267789eb816d00ec57535e689d8f62e8414c6056fa"
+      }
+    ],
+    "videos": {
+      "find-car-complete-hold-exit.mp4": {
+        "sha256": "0bfad74109445969a3e782b4296116569bef85cc8d3ff792cbd9555c1dd77c70",
+        "frames": 4
+      }
+    },
+    "reviewed_at": "2026-12-26T19:01:19.893923+08:00"
+  }
+}
