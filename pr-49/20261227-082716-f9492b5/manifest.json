@@ -1,0 +1,51 @@
+{
+  "sha": "f9492b599d3e0907752179c83360b0d418651576",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "merge-cars",
+  "entry": "from-find-car",
+  "files": [
+    {
+      "name": "merge-cars-from-find-car.mp4",
+      "sha256": "77d23c439a01f43f7d820ddb12074de0f351c83796985d2a5def66580776eb44",
+      "bytes": 128341,
+      "kind": "video"
+    },
+    {
+      "name": "merge-cars-from-find-car.gif",
+      "sha256": "7e433d6c927dedc47ff111de4a51b55d58c1ca0f81465f2ecd35c995d03aa99e",
+      "bytes": 235882,
+      "kind": "gif"
+    },
+    {
+      "name": "merge-cars-from-find-car-end.png",
+      "sha256": "5984bc704a9d77919cfaf2071ee66167e1c4656e1c28a9bbda145e7824afd552",
+      "bytes": 406457,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-27T08:27:16.544098+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 4,
+    "items": [
+      {
+        "name": "merge-cars-from-find-car.gif",
+        "sha256": "7e433d6c927dedc47ff111de4a51b55d58c1ca0f81465f2ecd35c995d03aa99e"
+      },
+      {
+        "name": "merge-cars-from-find-car-end.png",
+        "sha256": "5984bc704a9d77919cfaf2071ee66167e1c4656e1c28a9bbda145e7824afd552"
+      }
+    ],
+    "videos": {
+      "merge-cars-from-find-car.mp4": {
+        "sha256": "77d23c439a01f43f7d820ddb12074de0f351c83796985d2a5def66580776eb44",
+        "frames": 2
+      }
+    },
+    "reviewed_at": "2026-12-27T08:31:17.293313+08:00"
+  }
+}
