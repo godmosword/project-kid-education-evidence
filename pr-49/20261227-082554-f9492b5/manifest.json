@@ -1,0 +1,51 @@
+{
+  "sha": "f9492b599d3e0907752179c83360b0d418651576",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "find-car",
+  "entry": "wrong-then-right",
+  "files": [
+    {
+      "name": "find-car-wrong-then-right.mp4",
+      "sha256": "bcacc79fd8f9bd2fb6ba97dfe161adda0cca4ce287b438d2c7f8f38b67c86023",
+      "bytes": 133010,
+      "kind": "video"
+    },
+    {
+      "name": "find-car-wrong-then-right.gif",
+      "sha256": "92d9dd36577b5411d09fdb3ad0d953c0c55935a9303bf4eab1420726fc201447",
+      "bytes": 325587,
+      "kind": "gif"
+    },
+    {
+      "name": "find-car-wrong-then-right-end.png",
+      "sha256": "f0d5f96a1a6559d20e87175b8740cc62a53801e8eb71ae55a9d1d823a19b964b",
+      "bytes": 555351,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-27T08:25:54.644948+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 5,
+    "items": [
+      {
+        "name": "find-car-wrong-then-right.gif",
+        "sha256": "92d9dd36577b5411d09fdb3ad0d953c0c55935a9303bf4eab1420726fc201447"
+      },
+      {
+        "name": "find-car-wrong-then-right-end.png",
+        "sha256": "f0d5f96a1a6559d20e87175b8740cc62a53801e8eb71ae55a9d1d823a19b964b"
+      }
+    ],
+    "videos": {
+      "find-car-wrong-then-right.mp4": {
+        "sha256": "bcacc79fd8f9bd2fb6ba97dfe161adda0cca4ce287b438d2c7f8f38b67c86023",
+        "frames": 3
+      }
+    },
+    "reviewed_at": "2026-12-27T08:31:17.141855+08:00"
+  }
+}
