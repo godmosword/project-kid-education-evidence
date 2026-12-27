@@ -1,0 +1,51 @@
+{
+  "sha": "67a2fbdefe4837ca807bdb80e1c898e8f6824cdd",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "merge-cars",
+  "entry": "complete-hold-exit",
+  "files": [
+    {
+      "name": "merge-cars-complete-hold-exit.mp4",
+      "sha256": "aad7d58f81f96297666ae30ae17b78ddb559f16658c46948e76bc66b3862ccad",
+      "bytes": 275051,
+      "kind": "video"
+    },
+    {
+      "name": "merge-cars-complete-hold-exit.gif",
+      "sha256": "619f8167bca4fb306123dba46b4f44f85eead13e2cd6501f8d9901fbaa76de4d",
+      "bytes": 689277,
+      "kind": "gif"
+    },
+    {
+      "name": "merge-cars-complete-hold-exit-end.png",
+      "sha256": "8a171669e78d64a78ed3fdd943c3b1bdd3af716965031c3e1bb2ac839718a61d",
+      "bytes": 463095,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-27T09:37:18.985554+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 7,
+    "items": [
+      {
+        "name": "merge-cars-complete-hold-exit.gif",
+        "sha256": "619f8167bca4fb306123dba46b4f44f85eead13e2cd6501f8d9901fbaa76de4d"
+      },
+      {
+        "name": "merge-cars-complete-hold-exit-end.png",
+        "sha256": "8a171669e78d64a78ed3fdd943c3b1bdd3af716965031c3e1bb2ac839718a61d"
+      }
+    ],
+    "videos": {
+      "merge-cars-complete-hold-exit.mp4": {
+        "sha256": "aad7d58f81f96297666ae30ae17b78ddb559f16658c46948e76bc66b3862ccad",
+        "frames": 5
+      }
+    },
+    "reviewed_at": "2026-12-27T09:41:23.602770+08:00"
+  }
+}
