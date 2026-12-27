@@ -1,0 +1,51 @@
+{
+  "sha": "1673b4ba0e8cfc54321080d86044cd08a590aa6a",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "station-map",
+  "entry": "all-done",
+  "files": [
+    {
+      "name": "station-last.mp4",
+      "sha256": "55f68ac576de39ba57208902e7d0bdddf05a01fbd4b6ad7e284d8a0707d40236",
+      "bytes": 364230,
+      "kind": "video"
+    },
+    {
+      "name": "station-last.gif",
+      "sha256": "267a50cd964292cfe17b3e95e4a1ec9990c71da7d21aedf7f79f01c86c830622",
+      "bytes": 738294,
+      "kind": "gif"
+    },
+    {
+      "name": "station-last-end.png",
+      "sha256": "254dccb003850f010310cfda41149d5b1c53d6e658caecbc9e3403e38ba2b825",
+      "bytes": 611585,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-27T18:22:02.685219+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 7,
+    "items": [
+      {
+        "name": "station-last.gif",
+        "sha256": "267a50cd964292cfe17b3e95e4a1ec9990c71da7d21aedf7f79f01c86c830622"
+      },
+      {
+        "name": "station-last-end.png",
+        "sha256": "254dccb003850f010310cfda41149d5b1c53d6e658caecbc9e3403e38ba2b825"
+      }
+    ],
+    "videos": {
+      "station-last.mp4": {
+        "sha256": "55f68ac576de39ba57208902e7d0bdddf05a01fbd4b6ad7e284d8a0707d40236",
+        "frames": 5
+      }
+    },
+    "reviewed_at": "2026-12-27T18:23:00.656236+08:00"
+  }
+}
