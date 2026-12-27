@@ -1,0 +1,51 @@
+{
+  "sha": "f9492b599d3e0907752179c83360b0d418651576",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "merge-cars",
+  "entry": "wrong-then-right",
+  "files": [
+    {
+      "name": "merge-cars-wrong-then-right.mp4",
+      "sha256": "6d5287acc27403cda124f05637412d58b96c652a4b338970db947e2eb39cd66d",
+      "bytes": 167050,
+      "kind": "video"
+    },
+    {
+      "name": "merge-cars-wrong-then-right.gif",
+      "sha256": "a2bf2f2e3cc0ad43cfadef835063bb3ed5f1db72426710188e18c34b48b9f1ac",
+      "bytes": 359761,
+      "kind": "gif"
+    },
+    {
+      "name": "merge-cars-wrong-then-right-end.png",
+      "sha256": "7066dfb114143ff90b8098a45c07db3d213c3d9d3ab19a645b15e4572b7f04f7",
+      "bytes": 407066,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-27T08:27:37.033339+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 6,
+    "items": [
+      {
+        "name": "merge-cars-wrong-then-right.gif",
+        "sha256": "a2bf2f2e3cc0ad43cfadef835063bb3ed5f1db72426710188e18c34b48b9f1ac"
+      },
+      {
+        "name": "merge-cars-wrong-then-right-end.png",
+        "sha256": "7066dfb114143ff90b8098a45c07db3d213c3d9d3ab19a645b15e4572b7f04f7"
+      }
+    ],
+    "videos": {
+      "merge-cars-wrong-then-right.mp4": {
+        "sha256": "6d5287acc27403cda124f05637412d58b96c652a4b338970db947e2eb39cd66d",
+        "frames": 4
+      }
+    },
+    "reviewed_at": "2026-12-27T08:31:17.342759+08:00"
+  }
+}
