@@ -1,0 +1,51 @@
+{
+  "sha": "1673b4ba0e8cfc54321080d86044cd08a590aa6a",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "find-car",
+  "entry": "play-again",
+  "files": [
+    {
+      "name": "find-car-play-again.mp4",
+      "sha256": "beb875f8e264a20e53a6e317fefe4e52813eb6e41db7c599107133c234a43bbd",
+      "bytes": 207549,
+      "kind": "video"
+    },
+    {
+      "name": "find-car-play-again.gif",
+      "sha256": "fe4e49bbaa2528f1491579f953e71a8e7eb0e3bd329543fb0f8079cc3a7c53f7",
+      "bytes": 357322,
+      "kind": "gif"
+    },
+    {
+      "name": "find-car-play-again-end.png",
+      "sha256": "7f1562334a685e9d223a921ef882519797b5d2c2fa533ea9687fdb72f0cb4b39",
+      "bytes": 875988,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-27T18:19:35.491702+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 4,
+    "items": [
+      {
+        "name": "find-car-play-again.gif",
+        "sha256": "fe4e49bbaa2528f1491579f953e71a8e7eb0e3bd329543fb0f8079cc3a7c53f7"
+      },
+      {
+        "name": "find-car-play-again-end.png",
+        "sha256": "7f1562334a685e9d223a921ef882519797b5d2c2fa533ea9687fdb72f0cb4b39"
+      }
+    ],
+    "videos": {
+      "find-car-play-again.mp4": {
+        "sha256": "beb875f8e264a20e53a6e317fefe4e52813eb6e41db7c599107133c234a43bbd",
+        "frames": 2
+      }
+    },
+    "reviewed_at": "2026-12-27T18:23:00.083462+08:00"
+  }
+}
