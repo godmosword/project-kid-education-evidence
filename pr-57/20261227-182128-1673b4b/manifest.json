@@ -1,0 +1,51 @@
+{
+  "sha": "1673b4ba0e8cfc54321080d86044cd08a590aa6a",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "station-map",
+  "entry": "station-two",
+  "files": [
+    {
+      "name": "station-two.mp4",
+      "sha256": "b1dde0575032ffb2fa08eb85d6f792c8aac69d5b0e9da7183c4a8402de1338b6",
+      "bytes": 366160,
+      "kind": "video"
+    },
+    {
+      "name": "station-two.gif",
+      "sha256": "ca462f8ef34f7e7b8173cbab503e1c062574c359b8df1067336ed8936f238366",
+      "bytes": 786766,
+      "kind": "gif"
+    },
+    {
+      "name": "station-two-end.png",
+      "sha256": "7fa6a8d9beafd75b276ad1ff543dbdd723688bf0d09f242a1eb4742346c84499",
+      "bytes": 852668,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-27T18:21:28.617438+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 7,
+    "items": [
+      {
+        "name": "station-two.gif",
+        "sha256": "ca462f8ef34f7e7b8173cbab503e1c062574c359b8df1067336ed8936f238366"
+      },
+      {
+        "name": "station-two-end.png",
+        "sha256": "7fa6a8d9beafd75b276ad1ff543dbdd723688bf0d09f242a1eb4742346c84499"
+      }
+    ],
+    "videos": {
+      "station-two.mp4": {
+        "sha256": "b1dde0575032ffb2fa08eb85d6f792c8aac69d5b0e9da7183c4a8402de1338b6",
+        "frames": 5
+      }
+    },
+    "reviewed_at": "2026-12-27T18:23:00.561531+08:00"
+  }
+}
