@@ -1,0 +1,51 @@
+{
+  "sha": "172e93b5f97364abfce3e09a919b04c1fef3bf54",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "station-map",
+  "entry": "station-four",
+  "files": [
+    {
+      "name": "station-four.mp4",
+      "sha256": "13bd20cc8c528313b1613d6a1f6e255787ff88d3681bbd72f5582958ac238024",
+      "bytes": 363278,
+      "kind": "video"
+    },
+    {
+      "name": "station-four.gif",
+      "sha256": "23679e1616402cddaac8f580866b8b865de26c8c8bdad9a5f615c9af0b91e5d8",
+      "bytes": 828257,
+      "kind": "gif"
+    },
+    {
+      "name": "station-four-end.png",
+      "sha256": "16d2d8d1ce4b044e895cdf56cbb104c36a02e6367aa47e36aca07e4be2b72ba0",
+      "bytes": 864598,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-29T20:58:51.570425+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 7,
+    "items": [
+      {
+        "name": "station-four.gif",
+        "sha256": "23679e1616402cddaac8f580866b8b865de26c8c8bdad9a5f615c9af0b91e5d8"
+      },
+      {
+        "name": "station-four-end.png",
+        "sha256": "16d2d8d1ce4b044e895cdf56cbb104c36a02e6367aa47e36aca07e4be2b72ba0"
+      }
+    ],
+    "videos": {
+      "station-four.mp4": {
+        "sha256": "13bd20cc8c528313b1613d6a1f6e255787ff88d3681bbd72f5582958ac238024",
+        "frames": 5
+      }
+    },
+    "reviewed_at": "2026-12-29T21:15:39.433839+08:00"
+  }
+}
