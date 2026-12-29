@@ -1,0 +1,51 @@
+{
+  "sha": "172e93b5f97364abfce3e09a919b04c1fef3bf54",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "station-map",
+  "entry": "next-station",
+  "files": [
+    {
+      "name": "merge-cars-next.mp4",
+      "sha256": "8db6e3d82a5fe4420799f5e9ad3f38b37e7f1e0cc7c3dae30e42d93c515d69ba",
+      "bytes": 190251,
+      "kind": "video"
+    },
+    {
+      "name": "merge-cars-next.gif",
+      "sha256": "787237e8eed825d721a59ec246ffdf8dd5340d3aceb3b4b287189258ffd8de23",
+      "bytes": 323136,
+      "kind": "gif"
+    },
+    {
+      "name": "merge-cars-next-end.png",
+      "sha256": "4d41d41c1db713051a85d7059cd46f2d01fd258390ee10e17f189809f79b5536",
+      "bytes": 879514,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-29T20:57:59.805185+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 4,
+    "items": [
+      {
+        "name": "merge-cars-next.gif",
+        "sha256": "787237e8eed825d721a59ec246ffdf8dd5340d3aceb3b4b287189258ffd8de23"
+      },
+      {
+        "name": "merge-cars-next-end.png",
+        "sha256": "4d41d41c1db713051a85d7059cd46f2d01fd258390ee10e17f189809f79b5536"
+      }
+    ],
+    "videos": {
+      "merge-cars-next.mp4": {
+        "sha256": "8db6e3d82a5fe4420799f5e9ad3f38b37e7f1e0cc7c3dae30e42d93c515d69ba",
+        "frames": 2
+      }
+    },
+    "reviewed_at": "2026-12-29T21:15:39.319058+08:00"
+  }
+}
