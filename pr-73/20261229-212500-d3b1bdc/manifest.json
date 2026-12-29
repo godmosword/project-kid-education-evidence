@@ -1,0 +1,51 @@
+{
+  "sha": "d3b1bdc26ab1e58cc669bdb20b1346c28df0bb05",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "parent-guide",
+  "entry": "open-close",
+  "files": [
+    {
+      "name": "parent-guide.mp4",
+      "sha256": "7b8a9cea9103aa29dff60454c9a09e901f0461e3aa5bf4e682bb64f07e938882",
+      "bytes": 310472,
+      "kind": "video"
+    },
+    {
+      "name": "parent-guide.gif",
+      "sha256": "7e52f67304c7cac5bf80056f558d66f31704b920e627083b41e2b050560651fd",
+      "bytes": 298809,
+      "kind": "gif"
+    },
+    {
+      "name": "parent-guide-end.png",
+      "sha256": "e63ad8f77a280b76ff438f89fb43343a66e45293199784108ff070740000a019",
+      "bytes": 670457,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-29T21:25:00.993074+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 4,
+    "items": [
+      {
+        "name": "parent-guide.gif",
+        "sha256": "7e52f67304c7cac5bf80056f558d66f31704b920e627083b41e2b050560651fd"
+      },
+      {
+        "name": "parent-guide-end.png",
+        "sha256": "e63ad8f77a280b76ff438f89fb43343a66e45293199784108ff070740000a019"
+      }
+    ],
+    "videos": {
+      "parent-guide.mp4": {
+        "sha256": "7b8a9cea9103aa29dff60454c9a09e901f0461e3aa5bf4e682bb64f07e938882",
+        "frames": 2
+      }
+    },
+    "reviewed_at": "2026-12-29T21:26:06.420642+08:00"
+  }
+}
