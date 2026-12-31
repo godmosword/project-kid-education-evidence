@@ -1,0 +1,51 @@
+{
+  "sha": "10184fa6d08f142a21c3780ff83ee4859f3168bf",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "sticker-book",
+  "entry": "empty",
+  "files": [
+    {
+      "name": "sticker-book-empty.mp4",
+      "sha256": "2bb45bde06fb58969413b894e0046deda0a865461824bb2da895096318d8bda2",
+      "bytes": 152057,
+      "kind": "video"
+    },
+    {
+      "name": "sticker-book-empty.gif",
+      "sha256": "c6066a0389e4e4692a4c9dd6ce5205f99fbdae74d41f6a710db68b2dd5cf6a70",
+      "bytes": 196672,
+      "kind": "gif"
+    },
+    {
+      "name": "sticker-book-empty-end.png",
+      "sha256": "2c58a50b6a3608fac14da1f83f54666cbd26a7a28b1a10faa91b6746cd607799",
+      "bytes": 685977,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-31T16:34:19.342108+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 4,
+    "items": [
+      {
+        "name": "sticker-book-empty.gif",
+        "sha256": "c6066a0389e4e4692a4c9dd6ce5205f99fbdae74d41f6a710db68b2dd5cf6a70"
+      },
+      {
+        "name": "sticker-book-empty-end.png",
+        "sha256": "2c58a50b6a3608fac14da1f83f54666cbd26a7a28b1a10faa91b6746cd607799"
+      }
+    ],
+    "videos": {
+      "sticker-book-empty.mp4": {
+        "sha256": "2bb45bde06fb58969413b894e0046deda0a865461824bb2da895096318d8bda2",
+        "frames": 2
+      }
+    },
+    "reviewed_at": "2026-12-31T16:36:43.009393+08:00"
+  }
+}
