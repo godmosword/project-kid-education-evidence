@@ -1,0 +1,51 @@
+{
+  "sha": "5223574b8ccafa052871ce758e2a86ee16a3a114",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.2",
+  "simulator": "KidEducation-Verify",
+  "feature": "summon",
+  "entry": "from-find-car",
+  "files": [
+    {
+      "name": "merge-summon.mp4",
+      "sha256": "9d553bb3d4a0f4d9cf9f60713a803487182e0a18d176b0d6be8bb83e1a73ac77",
+      "bytes": 278259,
+      "kind": "video"
+    },
+    {
+      "name": "merge-summon.gif",
+      "sha256": "1c4c7d56b880ebf50b3ff51bc6aa87c20d4f2b31cd8cad3f02e0bd23ed51531f",
+      "bytes": 492322,
+      "kind": "gif"
+    },
+    {
+      "name": "merge-summon-end.png",
+      "sha256": "ea60c66cb124032d9f86cd0db8309cba3fc7b174b9b884352c75e7a102ac7f0c",
+      "bytes": 739494,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-31T13:10:27.742831+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 9,
+    "items": [
+      {
+        "name": "merge-summon.gif",
+        "sha256": "1c4c7d56b880ebf50b3ff51bc6aa87c20d4f2b31cd8cad3f02e0bd23ed51531f"
+      },
+      {
+        "name": "merge-summon-end.png",
+        "sha256": "ea60c66cb124032d9f86cd0db8309cba3fc7b174b9b884352c75e7a102ac7f0c"
+      }
+    ],
+    "videos": {
+      "merge-summon.mp4": {
+        "sha256": "9d553bb3d4a0f4d9cf9f60713a803487182e0a18d176b0d6be8bb83e1a73ac77",
+        "frames": 7
+      }
+    },
+    "reviewed_at": "2026-12-31T13:13:25.840883+08:00"
+  }
+}
