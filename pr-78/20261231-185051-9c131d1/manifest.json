@@ -1,0 +1,51 @@
+{
+  "sha": "9c131d1559b780201810adc5fd8ec0bfa7219c44",
+  "dirty": false,
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "simulator": "KidEducation-Verify",
+  "feature": "sticker-book",
+  "entry": "move",
+  "files": [
+    {
+      "name": "sticker-book-move.mp4",
+      "sha256": "3a688faedd583c0978b53276995b0a1ffb3674ffa44e6d2a12b4cfdd71f4b14f",
+      "bytes": 100638,
+      "kind": "video"
+    },
+    {
+      "name": "sticker-book-move.gif",
+      "sha256": "7035b14329fe32395c988ee6fa31bc9ef61292b35577a28c04e61e9745e3717c",
+      "bytes": 152734,
+      "kind": "gif"
+    },
+    {
+      "name": "sticker-book-move-end.png",
+      "sha256": "324e4feaad85d951ccbd917f893d6f4db35de229073cfb774248809cc819109f",
+      "bytes": 503343,
+      "kind": "screenshot"
+    }
+  ],
+  "captured_at": "2026-12-31T18:50:51.349095+08:00",
+  "visual_review": {
+    "ok": true,
+    "images_checked": 4,
+    "items": [
+      {
+        "name": "sticker-book-move.gif",
+        "sha256": "7035b14329fe32395c988ee6fa31bc9ef61292b35577a28c04e61e9745e3717c"
+      },
+      {
+        "name": "sticker-book-move-end.png",
+        "sha256": "324e4feaad85d951ccbd917f893d6f4db35de229073cfb774248809cc819109f"
+      }
+    ],
+    "videos": {
+      "sticker-book-move.mp4": {
+        "sha256": "3a688faedd583c0978b53276995b0a1ffb3674ffa44e6d2a12b4cfdd71f4b14f",
+        "frames": 2
+      }
+    },
+    "reviewed_at": "2026-12-31T18:54:10.706783+08:00"
+  }
+}
